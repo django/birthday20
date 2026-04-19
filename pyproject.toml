@@ -9,7 +9,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 dependencies = [
-    "hugo==0.148.2",
+    "hugo==0.160.1",
 ]
 
 [tool.uv]
